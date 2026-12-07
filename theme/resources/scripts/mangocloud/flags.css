@@ -1,0 +1,1080 @@
+
+.fi {
+    position: relative;
+    display: inline-block;
+    width: 1.3333333333em;
+    line-height: 1em;
+    background-size: contain;
+    background-position: 50%;
+    background-repeat: no-repeat;
+}
+
+.fi:before {
+    content: '\00a0';
+}
+
+.fi-squared {
+    width: 1em;
+    background-size: cover;
+}
+
+.fi-ac {
+    background-image: url('/mangocloud/flags/AC.svg');
+}
+
+.fi-ad {
+    background-image: url('/mangocloud/flags/AD.svg');
+}
+
+.fi-ae {
+    background-image: url('/mangocloud/flags/AE.svg');
+}
+
+.fi-af {
+    background-image: url('/mangocloud/flags/AF.svg');
+}
+
+.fi-ag {
+    background-image: url('/mangocloud/flags/AG.svg');
+}
+
+.fi-ai {
+    background-image: url('/mangocloud/flags/AI.svg');
+}
+
+.fi-al {
+    background-image: url('/mangocloud/flags/AL.svg');
+}
+
+.fi-am {
+    background-image: url('/mangocloud/flags/AM.svg');
+}
+
+.fi-ao {
+    background-image: url('/mangocloud/flags/AO.svg');
+}
+
+.fi-aq {
+    background-image: url('/mangocloud/flags/AQ.svg');
+}
+
+.fi-ar {
+    background-image: url('/mangocloud/flags/AR.svg');
+}
+
+.fi-as {
+    background-image: url('/mangocloud/flags/AS.svg');
+}
+
+.fi-at {
+    background-image: url('/mangocloud/flags/AT.svg');
+}
+
+.fi-au {
+    background-image: url('/mangocloud/flags/AU.svg');
+}
+
+.fi-aw {
+    background-image: url('/mangocloud/flags/AW.svg');
+}
+
+.fi-ax {
+    background-image: url('/mangocloud/flags/AX.svg');
+}
+
+.fi-az {
+    background-image: url('/mangocloud/flags/AZ.svg');
+}
+
+.fi-ba {
+    background-image: url('/mangocloud/flags/BA.svg');
+}
+
+.fi-bb {
+    background-image: url('/mangocloud/flags/BB.svg');
+}
+
+.fi-bd {
+    background-image: url('/mangocloud/flags/BD.svg');
+}
+
+.fi-be {
+    background-image: url('/mangocloud/flags/BE.svg');
+}
+
+.fi-bf {
+    background-image: url('/mangocloud/flags/BF.svg');
+}
+
+.fi-bg {
+    background-image: url('/mangocloud/flags/BG.svg');
+}
+
+.fi-bh {
+    background-image: url('/mangocloud/flags/BH.svg');
+}
+
+.fi-bi {
+    background-image: url('/mangocloud/flags/BI.svg');
+}
+
+.fi-bj {
+    background-image: url('/mangocloud/flags/BJ.svg');
+}
+
+.fi-bl {
+    background-image: url('/mangocloud/flags/BL.svg');
+}
+
+.fi-bm {
+    background-image: url('/mangocloud/flags/BM.svg');
+}
+
+.fi-bn {
+    background-image: url('/mangocloud/flags/BN.svg');
+}
+
+.fi-bo {
+    background-image: url('/mangocloud/flags/BO.svg');
+}
+
+.fi-bq {
+    background-image: url('/mangocloud/flags/BQ.svg');
+}
+
+.fi-bq-bo {
+    background-image: url('/mangocloud/flags/BQ-BO.svg');
+}
+
+.fi-bq-sa {
+    background-image: url('/mangocloud/flags/BQ-SA.svg');
+}
+
+.fi-bq-se {
+    background-image: url('/mangocloud/flags/BQ-SE.svg');
+}
+
+.fi-br {
+    background-image: url('/mangocloud/flags/BR.svg');
+}
+
+.fi-bs {
+    background-image: url('/mangocloud/flags/BS.svg');
+}
+
+.fi-bt {
+    background-image: url('/mangocloud/flags/BT.svg');
+}
+
+.fi-bv {
+    background-image: url('/mangocloud/flags/BV.svg');
+}
+
+.fi-bw {
+    background-image: url('/mangocloud/flags/BW.svg');
+}
+
+.fi-by {
+    background-image: url('/mangocloud/flags/BY.svg');
+}
+
+.fi-bz {
+    background-image: url('/mangocloud/flags/BZ.svg');
+}
+
+.fi-ca {
+    background-image: url('/mangocloud/flags/CA.svg');
+}
+
+.fi-cc {
+    background-image: url('/mangocloud/flags/CC.svg');
+}
+
+.fi-cd {
+    background-image: url('/mangocloud/flags/CD.svg');
+}
+
+.fi-cf {
+    background-image: url('/mangocloud/flags/CF.svg');
+}
+
+.fi-cg {
+    background-image: url('/mangocloud/flags/CG.svg');
+}
+
+.fi-ch {
+    background-image: url('/mangocloud/flags/CH.svg');
+}
+
+.fi-ci {
+    background-image: url('/mangocloud/flags/CI.svg');
+}
+
+.fi-ck {
+    background-image: url('/mangocloud/flags/CK.svg');
+}
+
+.fi-cl {
+    background-image: url('/mangocloud/flags/CL.svg');
+}
+
+.fi-cm {
+    background-image: url('/mangocloud/flags/CM.svg');
+}
+
+.fi-cn {
+    background-image: url('/mangocloud/flags/CN.svg');
+}
+
+.fi-co {
+    background-image: url('/mangocloud/flags/CO.svg');
+}
+
+.fi-cr {
+    background-image: url('/mangocloud/flags/CR.svg');
+}
+
+.fi-cu {
+    background-image: url('/mangocloud/flags/CU.svg');
+}
+
+.fi-cv {
+    background-image: url('/mangocloud/flags/CV.svg');
+}
+
+.fi-cw {
+    background-image: url('/mangocloud/flags/CW.svg');
+}
+
+.fi-cx {
+    background-image: url('/mangocloud/flags/CX.svg');
+}
+
+.fi-cy {
+    background-image: url('/mangocloud/flags/CY.svg');
+}
+
+.fi-cz {
+    background-image: url('/mangocloud/flags/CZ.svg');
+}
+
+.fi-de {
+    background-image: url('/mangocloud/flags/DE.svg');
+}
+
+.fi-dj {
+    background-image: url('/mangocloud/flags/DJ.svg');
+}
+
+.fi-dk {
+    background-image: url('/mangocloud/flags/DK.svg');
+}
+
+.fi-dm {
+    background-image: url('/mangocloud/flags/DM.svg');
+}
+
+.fi-do {
+    background-image: url('/mangocloud/flags/DO.svg');
+}
+
+.fi-dz {
+    background-image: url('/mangocloud/flags/DZ.svg');
+}
+
+.fi-ec {
+    background-image: url('/mangocloud/flags/EC.svg');
+}
+
+.fi-ee {
+    background-image: url('/mangocloud/flags/EE.svg');
+}
+
+.fi-eg {
+    background-image: url('/mangocloud/flags/EG.svg');
+}
+
+.fi-eh {
+    background-image: url('/mangocloud/flags/EH.svg');
+}
+
+.fi-er {
+    background-image: url('/mangocloud/flags/ER.svg');
+}
+
+.fi-es {
+    background-image: url('/mangocloud/flags/ES.svg');
+}
+
+.fi-es-ct {
+    background-image: url('/mangocloud/flags/ES-CT.svg');
+}
+
+.fi-et {
+    background-image: url('/mangocloud/flags/ET.svg');
+}
+
+.fi-eu {
+    background-image: url('/mangocloud/flags/EU.svg');
+}
+
+.fi-fi {
+    background-image: url('/mangocloud/flags/FI.svg');
+}
+
+.fi-fj {
+    background-image: url('/mangocloud/flags/FJ.svg');
+}
+
+.fi-fk {
+    background-image: url('/mangocloud/flags/FK.svg');
+}
+
+.fi-fm {
+    background-image: url('/mangocloud/flags/FM.svg');
+}
+
+.fi-fo {
+    background-image: url('/mangocloud/flags/FO.svg');
+}
+
+.fi-fr {
+    background-image: url('/mangocloud/flags/FR.svg');
+}
+
+.fi-ga {
+    background-image: url('/mangocloud/flags/GA.svg');
+}
+
+.fi-gb {
+    background-image: url('/mangocloud/flags/GB.svg');
+}
+
+.fi-gb-eng {
+    background-image: url('/mangocloud/flags/GB-ENG.svg');
+}
+
+.fi-gb-nir {
+    background-image: url('/mangocloud/flags/GB-NIR.svg');
+}
+
+.fi-gb-sct {
+    background-image: url('/mangocloud/flags/GB-SCT.svg');
+}
+
+.fi-gb-wls {
+    background-image: url('/mangocloud/flags/GB-WLS.svg');
+}
+
+.fi-gd {
+    background-image: url('/mangocloud/flags/GD.svg');
+}
+
+.fi-ge {
+    background-image: url('/mangocloud/flags/GE.svg');
+}
+
+.fi-gf {
+    background-image: url('/mangocloud/flags/GF.svg');
+}
+
+.fi-gg {
+    background-image: url('/mangocloud/flags/GG.svg');
+}
+
+.fi-gh {
+    background-image: url('/mangocloud/flags/GH.svg');
+}
+
+.fi-gi {
+    background-image: url('/mangocloud/flags/GI.svg');
+}
+
+.fi-gl {
+    background-image: url('/mangocloud/flags/GL.svg');
+}
+
+.fi-gm {
+    background-image: url('/mangocloud/flags/GM.svg');
+}
+
+.fi-gn {
+    background-image: url('/mangocloud/flags/GN.svg');
+}
+
+.fi-gp {
+    background-image: url('/mangocloud/flags/GP.svg');
+}
+
+.fi-gq {
+    background-image: url('/mangocloud/flags/GQ.svg');
+}
+
+.fi-gr {
+    background-image: url('/mangocloud/flags/GR.svg');
+}
+
+.fi-gs {
+    background-image: url('/mangocloud/flags/GS.svg');
+}
+
+.fi-gt {
+    background-image: url('/mangocloud/flags/GT.svg');
+}
+
+.fi-gu {
+    background-image: url('/mangocloud/flags/GU.svg');
+}
+
+.fi-gw {
+    background-image: url('/mangocloud/flags/GW.svg');
+}
+
+.fi-gy {
+    background-image: url('/mangocloud/flags/GY.svg');
+}
+
+.fi-hk {
+    background-image: url('/mangocloud/flags/HK.svg');
+}
+
+.fi-hm {
+    background-image: url('/mangocloud/flags/HM.svg');
+}
+
+.fi-hn {
+    background-image: url('/mangocloud/flags/HN.svg');
+}
+
+.fi-hr {
+    background-image: url('/mangocloud/flags/HR.svg');
+}
+
+.fi-ht {
+    background-image: url('/mangocloud/flags/HT.svg');
+}
+
+.fi-hu {
+    background-image: url('/mangocloud/flags/HU.svg');
+}
+
+.fi-ic {
+    background-image: url('/mangocloud/flags/IC.svg');
+}
+
+.fi-id {
+    background-image: url('/mangocloud/flags/ID.svg');
+}
+
+.fi-ie {
+    background-image: url('/mangocloud/flags/IE.svg');
+}
+
+.fi-il {
+    background-image: url('/mangocloud/flags/IL.svg');
+}
+
+.fi-im {
+    background-image: url('/mangocloud/flags/IM.svg');
+}
+
+.fi-in {
+    background-image: url('/mangocloud/flags/IN.svg');
+}
+
+.fi-io {
+    background-image: url('/mangocloud/flags/IO.svg');
+}
+
+.fi-iq {
+    background-image: url('/mangocloud/flags/IQ.svg');
+}
+
+.fi-ir {
+    background-image: url('/mangocloud/flags/IR.svg');
+}
+
+.fi-is {
+    background-image: url('/mangocloud/flags/IS.svg');
+}
+
+.fi-it {
+    background-image: url('/mangocloud/flags/IT.svg');
+}
+
+.fi-je {
+    background-image: url('/mangocloud/flags/JE.svg');
+}
+
+.fi-jm {
+    background-image: url('/mangocloud/flags/JM.svg');
+}
+
+.fi-jo {
+    background-image: url('/mangocloud/flags/JO.svg');
+}
+
+.fi-jp {
+    background-image: url('/mangocloud/flags/JP.svg');
+}
+
+.fi-ke {
+    background-image: url('/mangocloud/flags/KE.svg');
+}
+
+.fi-kg {
+    background-image: url('/mangocloud/flags/KG.svg');
+}
+
+.fi-kh {
+    background-image: url('/mangocloud/flags/KH.svg');
+}
+
+.fi-ki {
+    background-image: url('/mangocloud/flags/KI.svg');
+}
+
+.fi-km {
+    background-image: url('/mangocloud/flags/KM.svg');
+}
+
+.fi-kn {
+    background-image: url('/mangocloud/flags/KN.svg');
+}
+
+.fi-kp {
+    background-image: url('/mangocloud/flags/KP.svg');
+}
+
+.fi-kr {
+    background-image: url('/mangocloud/flags/KR.svg');
+}
+
+.fi-kw {
+    background-image: url('/mangocloud/flags/KW.svg');
+}
+
+.fi-ky {
+    background-image: url('/mangocloud/flags/KY.svg');
+}
+
+.fi-kz {
+    background-image: url('/mangocloud/flags/KZ.svg');
+}
+
+.fi-la {
+    background-image: url('/mangocloud/flags/LA.svg');
+}
+
+.fi-lb {
+    background-image: url('/mangocloud/flags/LB.svg');
+}
+
+.fi-lc {
+    background-image: url('/mangocloud/flags/LC.svg');
+}
+
+.fi-li {
+    background-image: url('/mangocloud/flags/LI.svg');
+}
+
+.fi-lk {
+    background-image: url('/mangocloud/flags/LK.svg');
+}
+
+.fi-lr {
+    background-image: url('/mangocloud/flags/LR.svg');
+}
+
+.fi-ls {
+    background-image: url('/mangocloud/flags/LS.svg');
+}
+
+.fi-lt {
+    background-image: url('/mangocloud/flags/LT.svg');
+}
+
+.fi-lu {
+    background-image: url('/mangocloud/flags/LU.svg');
+}
+
+.fi-lv {
+    background-image: url('/mangocloud/flags/LV.svg');
+}
+
+.fi-ly {
+    background-image: url('/mangocloud/flags/LY.svg');
+}
+
+.fi-ma {
+    background-image: url('/mangocloud/flags/MA.svg');
+}
+
+.fi-mc {
+    background-image: url('/mangocloud/flags/MC.svg');
+}
+
+.fi-md {
+    background-image: url('/mangocloud/flags/MD.svg');
+}
+
+.fi-me {
+    background-image: url('/mangocloud/flags/ME.svg');
+}
+
+.fi-mf {
+    background-image: url('/mangocloud/flags/MF.svg');
+}
+
+.fi-mg {
+    background-image: url('/mangocloud/flags/MG.svg');
+}
+
+.fi-mh {
+    background-image: url('/mangocloud/flags/MH.svg');
+}
+
+.fi-mk {
+    background-image: url('/mangocloud/flags/MK.svg');
+}
+
+.fi-ml {
+    background-image: url('/mangocloud/flags/ML.svg');
+}
+
+.fi-mm {
+    background-image: url('/mangocloud/flags/MM.svg');
+}
+
+.fi-mn {
+    background-image: url('/mangocloud/flags/MN.svg');
+}
+
+.fi-mo {
+    background-image: url('/mangocloud/flags/MO.svg');
+}
+
+.fi-mp {
+    background-image: url('/mangocloud/flags/MP.svg');
+}
+
+.fi-mq {
+    background-image: url('/mangocloud/flags/MQ.svg');
+}
+
+.fi-mr {
+    background-image: url('/mangocloud/flags/MR.svg');
+}
+
+.fi-ms {
+    background-image: url('/mangocloud/flags/MS.svg');
+}
+
+.fi-mt {
+    background-image: url('/mangocloud/flags/MT.svg');
+}
+
+.fi-mu {
+    background-image: url('/mangocloud/flags/MU.svg');
+}
+
+.fi-mv {
+    background-image: url('/mangocloud/flags/MV.svg');
+}
+
+.fi-mw {
+    background-image: url('/mangocloud/flags/MW.svg');
+}
+
+.fi-mx {
+    background-image: url('/mangocloud/flags/MX.svg');
+}
+
+.fi-my {
+    background-image: url('/mangocloud/flags/MY.svg');
+}
+
+.fi-mz {
+    background-image: url('/mangocloud/flags/MZ.svg');
+}
+
+.fi-na {
+    background-image: url('/mangocloud/flags/NA.svg');
+}
+
+.fi-nc {
+    background-image: url('/mangocloud/flags/NC.svg');
+}
+
+.fi-ne {
+    background-image: url('/mangocloud/flags/NE.svg');
+}
+
+.fi-nf {
+    background-image: url('/mangocloud/flags/NF.svg');
+}
+
+.fi-ng {
+    background-image: url('/mangocloud/flags/NG.svg');
+}
+
+.fi-ni {
+    background-image: url('/mangocloud/flags/NI.svg');
+}
+
+.fi-nl {
+    background-image: url('/mangocloud/flags/NL.svg');
+}
+
+.fi-no {
+    background-image: url('/mangocloud/flags/NO.svg');
+}
+
+.fi-np {
+    background-image: url('/mangocloud/flags/NP.svg');
+}
+
+.fi-nr {
+    background-image: url('/mangocloud/flags/NR.svg');
+}
+
+.fi-nu {
+    background-image: url('/mangocloud/flags/NU.svg');
+}
+
+.fi-nz {
+    background-image: url('/mangocloud/flags/NZ.svg');
+}
+
+.fi-om {
+    background-image: url('/mangocloud/flags/OM.svg');
+}
+
+.fi-pa {
+    background-image: url('/mangocloud/flags/PA.svg');
+}
+
+.fi-pe {
+    background-image: url('/mangocloud/flags/PE.svg');
+}
+
+.fi-pf {
+    background-image: url('/mangocloud/flags/PF.svg');
+}
+
+.fi-pg {
+    background-image: url('/mangocloud/flags/PG.svg');
+}
+
+.fi-ph {
+    background-image: url('/mangocloud/flags/PH.svg');
+}
+
+.fi-pk {
+    background-image: url('/mangocloud/flags/PK.svg');
+}
+
+.fi-pl {
+    background-image: url('/mangocloud/flags/PL.svg');
+}
+
+.fi-pm {
+    background-image: url('/mangocloud/flags/PM.svg');
+}
+
+.fi-pn {
+    background-image: url('/mangocloud/flags/PN.svg');
+}
+
+.fi-pr {
+    background-image: url('/mangocloud/flags/PR.svg');
+}
+
+.fi-ps {
+    background-image: url('/mangocloud/flags/PS.svg');
+}
+
+.fi-pt {
+    background-image: url('/mangocloud/flags/PT.svg');
+}
+
+.fi-pw {
+    background-image: url('/mangocloud/flags/PW.svg');
+}
+
+.fi-py {
+    background-image: url('/mangocloud/flags/PY.svg');
+}
+
+.fi-qa {
+    background-image: url('/mangocloud/flags/QA.svg');
+}
+
+.fi-re {
+    background-image: url('/mangocloud/flags/RE.svg');
+}
+
+.fi-ro {
+    background-image: url('/mangocloud/flags/RO.svg');
+}
+
+.fi-rs {
+    background-image: url('/mangocloud/flags/RS.svg');
+}
+
+.fi-ru {
+    background-image: url('/mangocloud/flags/RU.svg');
+}
+
+.fi-rw {
+    background-image: url('/mangocloud/flags/RW.svg');
+}
+
+.fi-sa {
+    background-image: url('/mangocloud/flags/SA.svg');
+}
+
+.fi-sb {
+    background-image: url('/mangocloud/flags/SB.svg');
+}
+
+.fi-sc {
+    background-image: url('/mangocloud/flags/SC.svg');
+}
+
+.fi-sd {
+    background-image: url('/mangocloud/flags/SD.svg');
+}
+
+.fi-se {
+    background-image: url('/mangocloud/flags/SE.svg');
+}
+
+.fi-sg {
+    background-image: url('/mangocloud/flags/SG.svg');
+}
+
+.fi-sh {
+    background-image: url('/mangocloud/flags/SH.svg');
+}
+
+.fi-si {
+    background-image: url('/mangocloud/flags/SI.svg');
+}
+
+.fi-sj {
+    background-image: url('/mangocloud/flags/SJ.svg');
+}
+
+.fi-sk {
+    background-image: url('/mangocloud/flags/SK.svg');
+}
+
+.fi-sl {
+    background-image: url('/mangocloud/flags/SL.svg');
+}
+
+.fi-sm {
+    background-image: url('/mangocloud/flags/SM.svg');
+}
+
+.fi-sn {
+    background-image: url('/mangocloud/flags/SN.svg');
+}
+
+.fi-so {
+    background-image: url('/mangocloud/flags/SO.svg');
+}
+
+.fi-sr {
+    background-image: url('/mangocloud/flags/SR.svg');
+}
+
+.fi-ss {
+    background-image: url('/mangocloud/flags/SS.svg');
+}
+
+.fi-st {
+    background-image: url('/mangocloud/flags/ST.svg');
+}
+
+.fi-sv {
+    background-image: url('/mangocloud/flags/SV.svg');
+}
+
+.fi-sx {
+    background-image: url('/mangocloud/flags/SX.svg');
+}
+
+.fi-sy {
+    background-image: url('/mangocloud/flags/SY.svg');
+}
+
+.fi-sz {
+    background-image: url('/mangocloud/flags/SZ.svg');
+}
+
+.fi-ta {
+    background-image: url('/mangocloud/flags/TA.svg');
+}
+
+.fi-tc {
+    background-image: url('/mangocloud/flags/TC.svg');
+}
+
+.fi-td {
+    background-image: url('/mangocloud/flags/TD.svg');
+}
+
+.fi-tf {
+    background-image: url('/mangocloud/flags/TF.svg');
+}
+
+.fi-tg {
+    background-image: url('/mangocloud/flags/TG.svg');
+}
+
+.fi-th {
+    background-image: url('/mangocloud/flags/TH.svg');
+}
+
+.fi-tj {
+    background-image: url('/mangocloud/flags/TJ.svg');
+}
+
+.fi-tk {
+    background-image: url('/mangocloud/flags/TK.svg');
+}
+
+.fi-tl {
+    background-image: url('/mangocloud/flags/TL.svg');
+}
+
+.fi-tm {
+    background-image: url('/mangocloud/flags/TM.svg');
+}
+
+.fi-tn {
+    background-image: url('/mangocloud/flags/TN.svg');
+}
+
+.fi-to {
+    background-image: url('/mangocloud/flags/TO.svg');
+}
+
+.fi-tr {
+    background-image: url('/mangocloud/flags/TR.svg');
+}
+
+.fi-tt {
+    background-image: url('/mangocloud/flags/TT.svg');
+}
+
+.fi-tv {
+    background-image: url('/mangocloud/flags/TV.svg');
+}
+
+.fi-tw {
+    background-image: url('/mangocloud/flags/TW.svg');
+}
+
+.fi-tz {
+    background-image: url('/mangocloud/flags/TZ.svg');
+}
+
+.fi-ua {
+    background-image: url('/mangocloud/flags/UA.svg');
+}
+
+.fi-ug {
+    background-image: url('/mangocloud/flags/UG.svg');
+}
+
+.fi-um {
+    background-image: url('/mangocloud/flags/UM.svg');
+}
+
+.fi-us {
+    background-image: url('/mangocloud/flags/US.svg');
+}
+
+.fi-uy {
+    background-image: url('/mangocloud/flags/UY.svg');
+}
+
+.fi-uz {
+    background-image: url('/mangocloud/flags/UZ.svg');
+}
+
+.fi-va {
+    background-image: url('/mangocloud/flags/VA.svg');
+}
+
+.fi-vc {
+    background-image: url('/mangocloud/flags/VC.svg');
+}
+
+.fi-ve {
+    background-image: url('/mangocloud/flags/VE.svg');
+}
+
+.fi-vg {
+    background-image: url('/mangocloud/flags/VG.svg');
+}
+
+.fi-vi {
+    background-image: url('/mangocloud/flags/VI.svg');
+}
+
+.fi-vn {
+    background-image: url('/mangocloud/flags/VN.svg');
+}
+
+.fi-vu {
+    background-image: url('/mangocloud/flags/VU.svg');
+}
+
+.fi-wf {
+    background-image: url('/mangocloud/flags/WF.svg');
+}
+
+.fi-ws {
+    background-image: url('/mangocloud/flags/WS.svg');
+}
+
+.fi-xa {
+    background-image: url('/mangocloud/flags/XA.svg');
+}
+
+.fi-xc {
+    background-image: url('/mangocloud/flags/XC.svg');
+}
+
+.fi-xk {
+    background-image: url('/mangocloud/flags/XK.svg');
+}
+
+.fi-xo {
+    background-image: url('/mangocloud/flags/XO.svg');
+}
+
+.fi-ye {
+    background-image: url('/mangocloud/flags/YE.svg');
+}
+
+.fi-yt {
+    background-image: url('/mangocloud/flags/YT.svg');
+}
+
+.fi-za {
+    background-image: url('/mangocloud/flags/ZA.svg');
+}
+
+.fi-zm {
+    background-image: url('/mangocloud/flags/ZM.svg');
+}
+
+.fi-zw {
+    background-image: url('/mangocloud/flags/ZW.svg');
+}
+

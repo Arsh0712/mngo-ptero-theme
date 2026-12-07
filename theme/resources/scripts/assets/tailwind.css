@@ -1,0 +1,8 @@
+
+@import '../mangocloud/theme.css';
+
+@import '../mangocloud/flags.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
